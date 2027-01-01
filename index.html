@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GravityFTTH — A clearer view of your fibre network</title>
+  <meta name="description" content="GravityFTTH is an upcoming standalone, multi-vendor fibre network management platform for ISPs and MSOs. Fibre network visibility, subscriber diagnostics and independent API integrations.">
+  <meta name="theme-color" content="#F7F8FA" id="theme-color">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GravityFTTH — A clearer view of your fibre network">
+  <meta property="og:description" content="Pre-launch. Standalone multi-vendor FTTH monitoring and diagnostics for ISPs and MSOs.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/GravityFTTH-icon-light.svg" id="favicon">
+  <script src="assets/js/theme.js"></script>
+  <link rel="preload" href="assets/fonts/SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="background-grid" aria-hidden="true"></div>
+
+  <div class="shell" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="GravityFTTH home">
+        <img class="brand-light" src="assets/svg/GravityFTTH-logo-transparent-light.svg" alt="GravityFTTH" width="202" height="54">
+        <img class="brand-dark" src="assets/svg/GravityFTTH-logo-transparent-dark.svg" alt="GravityFTTH" width="202" height="54">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#platform">Platform</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <span class="status-label"><span class="status-dot"></span> Pre-launch</span>
+        <label class="theme-select">
+          <span class="visually-hidden">Colour theme</span>
+          <select id="theme-mode" aria-label="Colour theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> FTTH management · for ISPs &amp; MSOs</div>
+          <h1 id="hero-title">Every fibre link.<br><span class="hero-accent">One clear view.</span></h1>
+          <p class="hero-description">GravityFTTH brings fibre network visibility, performance monitoring and subscriber diagnostics into one standalone, multi-vendor platform for ISPs and MSOs.</p>
+
+          <div class="hero-facts" aria-label="Product design principles">
+            <div><strong>Multi-vendor</strong><span>Modular adapters</span></div>
+            <div><strong>Read-first</strong><span>Initial scope</span></div>
+            <div><strong>API-first</strong><span>Open integration</span></div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:info@gravityftth.com?subject=GravityFTTH%20early%20access%20enquiry">Request early access <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#platform">Explore the platform <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">For operators interested in future pilot deployments. Opens your email client.</p>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustrative FTTH network topology, one OLT feeds two PON branches, each connecting two ONU endpoints">
+          <div class="visual-glow" aria-hidden="true"></div>
+          <div class="visual-card">
+            <div class="visual-header">
+              <div>
+                <p class="mono visual-kicker">Network topology</p>
+                <h2>From the OLT to your subscriber.</h2>
+              </div>
+              <span class="visual-status"><span class="sample-dot"></span> Illustration</span>
+            </div>
+            <div class="topology" aria-hidden="true">
+              <div class="topology-columns">
+                <span>Access</span><span>Distribution</span><span>Endpoints</span>
+              </div>
+              <div class="network-map">
+                <div class="network-grid"></div>
+                <div class="network-orbit orbit-one"></div><div class="network-orbit orbit-two"></div>
+                <i class="wire input-horizontal"></i>
+                <i class="wire input-vertical"></i>
+                <i class="wire input-upper"></i>
+                <i class="wire input-lower"></i>
+                <i class="wire upper-horizontal"></i>
+                <i class="wire lower-horizontal"></i>
+                <i class="wire upper-vertical"></i>
+                <i class="wire lower-vertical"></i>
+                <i class="wire endpoint-a"></i>
+                <i class="wire endpoint-b"></i>
+                <i class="wire endpoint-c"></i>
+                <i class="wire endpoint-d"></i>
+
+                <div class="network-node olt">
+                  <div class="node-symbol"><span></span><span></span><span></span></div>
+                  <strong>OLT</strong><small>Access layer</small>
+                </div>
+                <div class="network-node splitter splitter-one"><span class="node-dot"></span><strong>PON 01</strong><small>Branch</small></div>
+                <div class="network-node splitter splitter-two"><span class="node-dot"></span><strong>PON 02</strong><small>Branch</small></div>
+                <div class="network-node endpoint onu-one"><span class="node-dot"></span><strong>ONU 01</strong></div>
+                <div class="network-node endpoint onu-two"><span class="node-dot"></span><strong>ONU 02</strong></div>
+                <div class="network-node endpoint onu-three"><span class="node-dot"></span><strong>ONU 03</strong></div>
+                <div class="network-node endpoint onu-four"><span class="node-dot"></span><strong>ONU 04</strong></div>
+              </div>
+            </div>
+            <div class="visual-footer">
+              <div><span class="legend-dot topology-blue"></span><strong>Topology</strong></div>
+              <div><span class="legend-dot topology-outline"></span><strong>Optical visibility</strong></div>
+              <div><span class="legend-dot topology-muted"></span><strong>Correlation</strong></div>
+            </div>
+            <p class="visual-caption">Conceptual network view. Not live monitoring data.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="release-strip" aria-label="Development status">
+        <div class="release-mark"><span class="status-dot"></span></div>
+        <div class="release-content">
+          <p class="mono">Coming soon</p>
+          <h2>Built for the realities of ISP operations.</h2>
+          <p>GravityFTTH is in active development. The website describes the product's full development scope; pilot availability and device compatibility will be announced after qualification.</p>
+        </div>
+        <a class="text-link" href="mailto:info@gravityftth.com?subject=GravityFTTH%20pilot%20enquiry">Discuss a pilot <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="section" id="platform" aria-labelledby="platform-title">
+        <div class="section-heading">
+          <span class="mono">The platform</span>
+          <h2 id="platform-title">See the network.<br>Understand the subscriber.</h2>
+          <p>Three connected areas of focus for a unified fibre access network.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="mono">Network visibility</span>
+            <h3>From inventory to topology.</h3>
+            <p>Organise NAS, OLT, PON and ONU inventory in a scoped, multi-operator view, with topology and device capability context.</p>
+            <div class="tags" aria-label="Inventory scope"><span>NAS</span><span>OLT</span><span>PON</span><span>ONU / ONT</span></div>
+          </article>
+          <article class="pillar">
+            <div class="pillar-symbol symbol-monitor" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="mono">Network health</span>
+            <h3>Make optical signals useful.</h3>
+            <p>Bring optical readings, device observations, uptime and performance trends together for monitoring, alarms and diagnostics.</p>
+            <div class="tags" aria-label="Monitoring scope"><span>Optical power</span><span>Telemetry</span><span>Alarms</span></div>
+          </article>
+          <article class="pillar">
+            <div class="pillar-symbol symbol-correlation" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="mono">Subscriber insight</span>
+            <h3>Connect service and network.</h3>
+            <p>Correlate subscriber sessions, network endpoints and supported CPE observations using approved API integrations and traceable evidence.</p>
+            <div class="tags" aria-label="Correlation scope"><span>AAA APIs</span><span>CPE</span><span>Diagnostics</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section capabilities" aria-labelledby="capabilities-title">
+        <div class="section-heading compact">
+          <span class="mono">Platform capabilities</span>
+          <h2 id="capabilities-title">Everything your fibre network needs.</h2>
+          <p>Inventory, network health, subscriber intelligence, integrations and the operational controls to bring them together.</p>
+        </div>
+        <div class="capability-grid">
+          <article class="capability"><span class="cap-label"><span></span> Inventory &amp; topology</span><h3>Unified multi-operator inventory</h3><p>NAS, operators, contacts, network realms, OLTs, PON ports, ONUs and their relationships. Searchable inventory, survey workbook import, validation, deduplication and audit.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Collection</span><h3>SNMP &amp; SSH polling</h3><p>Read-only collection with modular adapter profiles, per-device scheduling, retries, timeouts, rate limits and normalization.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Vendor support</span><h3>Versioned vendor driver ecosystem</h3><p>Generic SNMP baseline, vendor-specific parsers and model/firmware compatibility catalogue. Capability-aware metrics and conformance testing.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Telemetry</span><h3>OLT, PON &amp; ONU monitoring</h3><p>Optical readings, traffic, uptime and operational counters. History, configurable retention and proper reset, wrap, stale-data and unknown-value handling.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> NOC</span><h3>Network operations dashboard</h3><p>Inventory and topology views, optical trends, configurable thresholds, alarm states, event history and data freshness.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Subscriber correlation</span><h3>Connect subscribers to ONUs</h3><p>Correlate username, network session, VLAN, MAC address and ONU serial from NAS, AAA and topology evidence; make confidence and ambiguity visible.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> NAS &amp; network APIs</span><h3>RouterOS, AAA &amp; NMS integrations</h3><p>Read-only MikroTik RouterOS API workflows, provider-neutral AAA/RADIUS and NMS integration via documented APIs, plus configurable generic HTTP adapters.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Diagnostics</span><h3>Access-path troubleshooting</h3><p>Bounded ping, DNS and HTTP diagnostics for authorised targets, with clear distinction between the management and subscriber path.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> CPE management</span><h3>GenieACS &amp; CPE diagnostics</h3><p>API-based device identity, WAN/LAN/Wi-Fi visibility, diagnostic capabilities and secure enrollment workflows for compatible CPE.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Incidents</span><h3>Evidence-based incident correlation</h3><p>Identify probable LOS clusters, power loss, optical degradation, PON and uplink congestion, and stale-data conditions with evidence and confidence.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Notifications</span><h3>Actionable alarms &amp; suppression</h3><p>In-app alerts, maintenance windows, deduplication, notification policies and controlled external delivery pathways.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Identity &amp; governance</span><h3>Tenant isolation, RBAC &amp; MFA</h3><p>Standalone operator identity, tenant-scoped permissions, local password + WebAuthn authentication, redacted audit trails and scoped access.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Deployment</span><h3>Self-hosted native deployment</h3><p>Native Debian systemd operation, health monitoring, backup/restore, documented upgrades, controlled rollout and rollback.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Scale &amp; reliability</span><h3>Designed for growing ISP networks</h3><p>Design target of 25,000 ONUs for synthetic sizing, with workload, resilience and recovery validation before production capacity claims.</p></article>
+          <article class="capability"><span class="cap-label"><span></span> Architecture</span><h3>API-first &amp; provider-independent</h3><p>Versioned API boundaries and a Go/PostgreSQL backend; native React/TypeScript console with independently replaceable vendor adapters.</p></article>
+          <article class="capability future"><span class="cap-label"><span></span> Future scope</span><h3>Controlled provisioning</h3><p>Separate, explicitly authorised ONU provisioning and reboot with dry-run, change review, approval, idempotency, audit and rollback. Outside the initial read-only scope.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="architecture" aria-labelledby="architecture-title">
+        <div class="architecture-panel">
+          <div class="architecture-copy">
+            <span class="mono">Architecture</span>
+            <h2 id="architecture-title">Independent by design.<br>Connected by APIs.</h2>
+            <p>GravityFTTH is designed as a standalone platform on native Debian 13 infrastructure. Its modular architecture keeps network adapter logic separate from inventory, telemetry and presentation.</p>
+            <a class="text-link" href="mailto:info@gravityftth.com?subject=GravityFTTH%20technical%20enquiry">Ask about compatibility <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="architecture-stack">
+            <div class="stack-row stack-primary"><span class="stack-bullet"></span><div><strong>Operator console</strong><small>React · TypeScript</small></div></div>
+            <div class="stack-bridge" aria-hidden="true"></div>
+            <div class="stack-row"><span class="stack-bullet"></span><div><strong>GravityFTTH core</strong><small>Go · PostgreSQL · modular drivers</small></div></div>
+            <div class="stack-bridge" aria-hidden="true"></div>
+            <div class="stack-subgrid">
+              <div class="stack-row"><div><strong>Device adapters</strong><small>OLT · NAS · ONU</small></div></div>
+              <div class="stack-row"><div><strong>Optional APIs</strong><small>AAA · NMS · GenieACS</small></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="integration-band">
+          <div><h3>GravityAAA is optional, not required.</h3><p>GravityFTTH has a separate product scope and an independent authentication model.</p></div>
+          <a class="integration-link" href="https://gravityaaa.in/" target="_blank" rel="noopener noreferrer">Explore GravityAAA <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading compact">
+          <span class="mono">Questions</span>
+          <h2 id="faq-title">Get to know GravityFTTH.</h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>What is GravityFTTH?</summary><p>An upcoming standalone platform for multi-vendor FTTH network monitoring, diagnostics and subscriber correlation, built for ISP and MSO operations teams.</p></details>
+          <details><summary>Which OLT vendors and models will be supported?</summary><p>GravityFTTH uses a modular vendor adapter architecture. The compatible device and firmware list will be published after model-specific qualification, rather than promising unverified universal support.</p></details>
+          <details><summary>Do I need GravityAAA or a specific NMS?</summary><p>No. GravityFTTH is an independent platform. GravityAAA and compatible third-party AAA and NMS providers are optional integrations through documented APIs.</p></details>
+          <details><summary>Will the platform provision devices?</summary><p>The initial scope focuses on read-only inventory, monitoring and diagnostics. Any future controlled provisioning will be a separately validated scope.</p></details>
+          <details><summary>How can I request early access?</summary><p>Email <a href="mailto:info@gravityftth.com">info@gravityftth.com</a> with your network size and areas of interest. Pilot availability and scope are not yet confirmed.</p></details>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="contact-title">
+        <div><span class="mono">Let's connect</span><h2 id="contact-title">Building the future of fibre operations.</h2><p>Tell us about your network, your challenges and what you would like GravityFTTH to solve.</p></div>
+        <a class="button button-primary" href="mailto:info@gravityftth.com?subject=GravityFTTH%20enquiry">Contact the team <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand"><a class="brand" href="#top" aria-label="GravityFTTH home"><img class="brand-light" src="assets/svg/GravityFTTH-logo-transparent-light.svg" alt="GravityFTTH" width="158" height="42"><img class="brand-dark" src="assets/svg/GravityFTTH-logo-transparent-dark.svg" alt="GravityFTTH" width="158" height="42"></a><span>A LaunchIX product · Pre-launch</span></div>
+      <div class="footer-links"><a href="https://launchix.in/" target="_blank" rel="noopener noreferrer">LaunchIX ↗</a><a href="https://gravityaaa.in/" target="_blank" rel="noopener noreferrer">GravityAAA ↗</a><a href="mailto:info@gravityftth.com">Contact</a></div>
+      <small>© 2027 GravityFTTH</small>
+    </footer>
+  </div>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

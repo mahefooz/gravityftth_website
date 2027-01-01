@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="512" height="512" role="img" aria-labelledby="brand-title">
+  <title id="brand-title">GravityFTTH network mark</title>
+  <g id="ftth-network" aria-hidden="true">
+    <path d="M27.80 35.43 L63 16 M29 40 H63 M27.80 44.57 L63 64" fill="none" stroke="#4D8BFF" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#4D8BFF">
+      <circle cx="63" cy="16" r="5.8"/>
+      <circle cx="63" cy="40" r="5.8"/>
+      <circle cx="63" cy="64" r="5.8"/>
+    </g>
+    <path d="M29 40 A9 9 0 1 1 11 40 A9 9 0 1 1 29 40 Z M23.5 40 A3.5 3.5 0 1 0 16.5 40 A3.5 3.5 0 1 0 23.5 40 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  </g>
+</svg>
